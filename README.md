@@ -1,2 +1,7 @@
-# actiondelta-demo
-Controlled public demo for ActionDelta workflow-diff findings
+# ActionDelta demo
+
+This repository is a controlled demonstration of ActionDelta. The open pull request intentionally adds workflow configuration risks so the ActionDelta check can show its annotations and job summary.
+
+The demo workflows are fixtures, not production guidance. Do not copy `.github/workflows/demo.yml` into a real project.
+
+See the [ActionDelta project](https://github.com/ActionDelta/ActionDelta) for the action and its rules.

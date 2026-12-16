@@ -1,0 +1,20 @@
+name: ActionDelta review
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/**"
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Review workflow changes
+        uses: ActionDelta/ActionDelta@c65d02ba2f70286dc50f623d01f527f3d3e8e0ec
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          fail-on-findings: true
