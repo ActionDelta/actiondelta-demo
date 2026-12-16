@@ -1,6 +1,6 @@
 # ActionDelta demo
 
-This repository is a controlled demonstration of ActionDelta. The open pull request intentionally adds workflow configuration risks so the ActionDelta check can show its annotations and job summary.
+This repository is a controlled demonstration of ActionDelta. The open pull request intentionally adds workflow configuration risks so the ActionDelta check can show its annotations and job summary. The fixture workflow has `if: false`, so it never executes, even if merged.
 
 The demo workflows are fixtures, not production guidance. Do not copy `.github/workflows/demo.yml` into a real project.
 
